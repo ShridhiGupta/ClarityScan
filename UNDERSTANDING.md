@@ -1,4 +1,4 @@
-# X-Ray Lung Enhancer - Deep Codebase Analysis
+# X-Ray Lung Enhancer
 
 ## PROJECT OVERVIEW
 
